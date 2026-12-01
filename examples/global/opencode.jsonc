@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Merge into the global OpenCode config after the npm release.
+  "plugins": ["@carlosmms1/crewcode@0.1.0"]
+}

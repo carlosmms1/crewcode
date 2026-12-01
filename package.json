@@ -1,0 +1,50 @@
+{
+  "name": "@carlosmms1/crewcode",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Agent orchestration harness for OpenCode V2 and Git worktrees",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carlosmms1/crewcode.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "type": "module",
+  "bin": {
+    "crewcode": "dist/harness/cli.js"
+  },
+  "exports": {
+    ".": "./dist/plugins/harness/index.js"
+  },
+  "files": [
+    "CONTRIBUTING.md",
+    "README.pt-BR.md",
+    "docs/updating.md",
+    "docs/pt-BR",
+    "dist",
+    "examples",
+    "src/agents",
+    "src/skills"
+  ],
+  "packageManager": "pnpm@10.30.0",
+  "engines": {
+    "node": ">=22.22.1"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "check": "pnpm typecheck && pnpm test",
+    "prepack": "pnpm build",
+    "prepublishOnly": "pnpm check",
+    "test": "node --test tests/tooling/*.test.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.0.25"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.9.2"
+  }
+}

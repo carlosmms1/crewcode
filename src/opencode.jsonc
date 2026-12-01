@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Hierarquia Root → Peer → Leaf da skill `orchestrator`.
+  // O OpenCode v2.0.25 lê a chave em experimental.* (a top-level é descartada).
+  // Default = 1 (subagents não aninham); 2 permite Peer → Leaf.
+  "experimental": {
+    "subagent_depth": 2
+  },
+  // Plugin local do harness (tools nativas de provisionamento). Descoberto
+  // automaticamente em .opencode/plugins/**, mas declarado explicitamente para
+  // tornar o carregamento determinístico e independente da ordem de ativação
+  // da location.
+  //
+  // `herdr-reconcile` é o companheiro que reconcilia o estado `blocked` espúrio
+  // do pane após um turno falho.
+  "plugins": ["./plugins/harness", "./plugins/herdr-reconcile"]
+}

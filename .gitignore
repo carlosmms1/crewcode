@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+.task/
+.env
+.env.*
+!.env.example
