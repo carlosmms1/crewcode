@@ -36,14 +36,16 @@
   npm `11.19.1`, pnpm `10.30.0`, CLI OpenCode `2.4.3`, SDK
   `@opencode/plugin` `2.0.25` e Herdr `0.9.5`.
 
-## 4. Publicar, após aprovação
+## 4. Publicar — concluído
 
-- Renomear o repositório privado e publicar um snapshot revisado, com histórico
-  novo, em `carlosmms1/crewcode`. Confirmar que a conta de publicação controla
-  o escopo `@carlosmms1` antes de publicar no npm.
-- Publicar `0.1.0` com `npm publish --tag next`, testar o pacote **pelo registro** com
-  `npx`, configuração por projeto e `opencode plugin add`. Se passar, promover
-  com `npm dist-tag add @carlosmms1/crewcode@0.1.0 latest` e publicar a tag e o
-  release do GitHub.
+- O repositório privado foi renomeado para `carlosmms1/crewcode-private`. O
+  público `carlosmms1/crewcode` foi criado a partir de um snapshot com um único
+  commit, sem histórico privado.
+- `@carlosmms1/crewcode@0.1.0` foi enviado ao npm por staged publishing e
+  aprovado com 2FA. A instalação pelo registro foi validada com `npx`, por
+  projeto e com `opencode plugin add`, preservando definições locais.
+- `next` e `latest` apontam para `0.1.0`; a tag e o release `v0.1.0` estão no
+  GitHub.
 - Para releases seguintes, configurar o Trusted Publishing do npm com
-  identidade do GitHub Actions e manter a versão anterior disponível para rollback.
+  identidade do GitHub Actions, revogar o token de bypass e manter a versão
+  anterior disponível para rollback.

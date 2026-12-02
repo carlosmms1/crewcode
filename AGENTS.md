@@ -4,7 +4,7 @@
 
 - From the root, use Node ≥22.22.1 and pnpm 10.30.0: `pnpm install --frozen-lockfile`, then `pnpm check` (typecheck → test, as in CI). TypeScript is checked with `noEmit`; Node runs the `.ts` sources directly, including their explicit `.ts` imports.
 - Run one suite with `node --test tests/tooling/harness-core.test.mjs`; add `--test-name-pattern '<regex>'` before the filename to select cases. The suite needs Git and Bash but no live OpenCode, Herdr, or model credentials. `herdr-worker.test.mjs` creates real temporary Git worktrees and shadows the CLIs via `PATH`; unset `OPENCODE_BIN` and `HERDR_BIN` if your environment overrides them.
-- `pnpm pack` builds the JS entrypoints via `prepack`. The npm name is `@carlosmms1/crewcode` and the bin is `crewcode`; use an installed tarball to test before publishing. See `docs/roadmap.md` for the first-release gates.
+- `pnpm pack` builds the JS entrypoints via `prepack`. The published npm name is `@carlosmms1/crewcode` and the bin is `crewcode`; test an installed tarball before publishing. See `docs/roadmap.md` for release status.
 
 ## Where changes belong
 

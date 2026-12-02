@@ -8,8 +8,8 @@ os processos dos workers e o OpenCode gerenciando as sessões.
 
 ## Instalação pelo npm
 
-Os comandos abaixo passam a funcionar quando `@carlosmms1/crewcode@0.1.0`
-for publicado.
+Os comandos abaixo instalam a versão `0.1.0`. Fixe a mesma versão em `plugins`
+e no `npx` para tornar atualizações e rollback explícitos.
 
 ### Por projeto
 
@@ -57,7 +57,8 @@ A instalação por projeto e global foi validada com a CLI **OpenCode 2.4.3**,
 o SDK **`@opencode/plugin` 2.0.25** e **Node.js 24.22.2**. O smoke com
 **Herdr 0.9.5** iniciou um worker real, reutilizou a sessão em um retry e
 confirmou o vínculo com OpenCode e Herdr via `status`. Nenhuma outra versão
-da CLI do OpenCode é declarada como suportada.
+da CLI do OpenCode é declarada como suportada. A versão `0.1.0` também foi
+instalada pelo registro npm nos dois escopos.
 
 ## Desenvolvimento
 

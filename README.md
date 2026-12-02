@@ -8,7 +8,8 @@ processes and OpenCode managing sessions.
 
 ## Install from npm
 
-The commands below apply once `@carlosmms1/crewcode@0.1.0` is published.
+The commands below install `0.1.0`. Pin the same version in `plugins` and
+`npx` so updates and rollbacks are explicit.
 
 ### Project
 
@@ -54,7 +55,8 @@ Validated with OpenCode CLI **2.4.3**, `@opencode/plugin` **2.0.25** and
 Node.js **24.22.2**: project and global installation, including local agent and
 skill precedence. A provisioning smoke on Herdr **0.9.5** started a real
 worker; retry reused its session, and `status` confirmed the OpenCode/Herdr
-binding. No other OpenCode CLI versions are declared supported.
+binding. Version `0.1.0` was also installed from the npm registry in both
+scopes. No other OpenCode CLI versions are declared supported.
 
 ## Layout
 
